@@ -34,10 +34,10 @@ mongod --dbpath db
 npm install
 ```
 
-### Start server
+### Build project and start a server
 
 ```
-npm start
+gulp
 ```
 
 ### Open the application in a browser

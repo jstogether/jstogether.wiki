@@ -48,7 +48,7 @@ open http://127.0.0.1:1025
 
 ### Troubleshooting
 
-### Mongo server have to be running before of the application
+#### Mongo server have to be running before of the application
 ```
 Environment Variable NODE_ENV not set - using default config
 Listening!  127.0.0.1:1025

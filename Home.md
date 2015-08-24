@@ -1,6 +1,6 @@
 Welcome to the jstogether wiki!
 
-# Project setup
+# Setup
 
 ## OSX
 
@@ -16,25 +16,37 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 brew install mongodb
 ```
 
-### Clone the repository
+## Ubuntu
+
+### Install system requirements
 
 ```
-git@github.com:jstogether/jstogether.git
+sudo apt-get update
+sudo apt-get install -y build-essential ca-certificates git mongodb nodejs npm
+sudo ln -s /usr/bin/nodejs /usr/bin/node
 ```
 
-### Start mongodb server using the project database
+## Common
+
+### Clone the repository
 
 ```
-mongod --dbpath db
+git clone --depth 1 git@github.com:jstogether/jstogether.git
 ```
 
-### Install the rest of dependencies
+### Start database server
+
+```
+mongod --dbpath db &
+```
+
+### Install project dependencies
 
 ```
 npm install
 ```
 
-### Build project and start a server
+### Build and run application
 
 ```
 gulp
@@ -46,9 +58,9 @@ gulp
 open http://127.0.0.1:1025
 ```
 
-### Troubleshooting
+# Troubleshooting
 
-#### Mongo server have to be running before of the application
+## Mongo server have to be running before of the application
 ```
 Environment Variable NODE_ENV not set - using default config
 Listening!  127.0.0.1:1025
